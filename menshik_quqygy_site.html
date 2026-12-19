@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Меншік құқығы | Құқық әлемі</title>
+<style>
+:root{--navy:#10233f;--blue:#2457a6;--gold:#f2bd55;--ink:#17263c;--muted:#607087;--paper:#f5f7fb;--white:#fff;--line:#e4eaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+header{background:rgba(16,35,63,.97);color:white;position:sticky;top:0;z-index:5;box-shadow:0 5px 22px #10233f22}
+.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:800;letter-spacing:.3px;font-size:18px}.logo span{color:var(--gold)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#e9eef7;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#10233f 0%,#1b477e 68%,#2863a9 100%);color:white;padding:82px 22px 88px}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:14px 0 20px;max-width:700px}
+.hero p{font-size:18px;color:#dce7f6;max-width:650px}
+.cta{display:inline-block;margin-top:18px;background:var(--gold);color:#182b45;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:10px}
+.hero-art{border:1px solid #ffffff30;background:#ffffff12;border-radius:28px;padding:28px;text-align:center}
+.hero-art .symbol{font-size:104px;line-height:1.2}.hero-art strong{display:block;font-size:19px}.hero-art small{color:#dce7f6}
+main{max-width:1120px;margin:auto;padding:56px 22px}
+section{scroll-margin-top:90px;margin-bottom:58px}
+.section-head{margin-bottom:24px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(27px,4vw,38px);line-height:1.2;margin:7px 0 10px;color:var(--navy)}
+.lead{color:var(--muted);max-width:760px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 24px #10233f08}
+.icon{width:46px;height:46px;border-radius:13px;background:#edf3fc;display:grid;place-items:center;font-size:23px;margin-bottom:14px}
+.card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+.definition{background:white;border-left:5px solid var(--gold);border-radius:0 16px 16px 0;padding:24px 28px;box-shadow:0 8px 24px #10233f08;font-size:18px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.list-card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px}
+.list-card h3{margin-top:0;color:var(--navy)}.list-card li{margin:9px 0;color:var(--muted)}
+.note{background:#fff8e8;border:1px solid #f5dfb1;border-radius:14px;padding:17px 20px;color:#634b1e;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;counter-reset:step}
+.step{background:white;padding:22px;border:1px solid var(--line);border-radius:16px}
+.step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--blue);font-size:13px;font-weight:800;margin-bottom:12px}
+.quiz{background:var(--navy);color:white;border-radius:22px;padding:28px}
+.quiz h2{color:white}.question{font-weight:700;font-size:18px;margin:18px 0 12px}
+.option{display:block;width:100%;text-align:left;background:#ffffff12;color:white;border:1px solid #ffffff35;padding:12px 15px;border-radius:10px;margin:9px 0;cursor:pointer;font:inherit}
+.option:hover{background:#ffffff25}.option:disabled{cursor:default;opacity:.9}
+#feedback{margin-top:14px;font-weight:700;min-height:28px}
+footer{background:#0b1b31;color:#c7d3e4;padding:30px 22px;text-align:center;font-size:13px}
+footer strong{color:white}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero-art{display:none}.cards,.two-col,.steps{grid-template-columns:1fr}nav{gap:10px}nav a{font-size:12px}.hero{padding:60px 22px}}
+.table-wrap{overflow-x:auto;background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px #10233f08}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th{background:var(--navy);color:white;text-align:left;padding:14px 18px;font-size:14px}
+td{padding:14px 18px;border-top:1px solid var(--line);color:var(--muted)}
+td:first-child{color:var(--navy);font-weight:700}td:nth-child(2){white-space:nowrap;font-weight:700;color:var(--blue)}
+tr:hover td{background:#f8faff}
+@media(max-width:760px){nav a{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">ҚҰҚЫҚ <span>ӘЛЕМІ</span></div><nav><a href="#about">Түсінігі</a><a href="#types">Түрлері</a><a href="#rights">Өкілеттіктер</a><a href="#protection">Қорғау</a><a href="#laws">Заңнама</a><a href="#quiz">Тест</a></nav></div></header>
+<div class="hero"><div class="hero-inner"><div><div class="eyebrow">Құқықтық сауаттылық</div><h1>Меншік құқығы</h1><p>Өз мүлкіңді иелену, пайдалану және оған билік ету құқығы туралы қарапайым әрі түсінікті ақпарат.</p><a class="cta" href="#about">Зерттеуді бастау →</a></div><div class="hero-art"><div class="symbol">⚖️</div><strong>Әр адамның құқығы қорғалуы тиіс</strong><small>Заңды біл — құқығыңды қорға</small></div></div></div>
+<main>
+<section id="about"><div class="section-head"><div class="eyebrow">01 · Негізгі түсінік</div><h2>Меншік құқығы дегеніміз не?</h2><p class="lead">Меншік құқығы — адамның немесе ұйымның өзіне тиесілі мүлікке қатысты заңмен танылатын және қорғалатын құқығы.</p></div><div class="definition">Меншік иесі өз мүлкін заң шегінде иеленуге, пайдалануға және оған билік етуге құқылы. Бұл құқық басқа адамдардың құқықтарын және заң талаптарын бұзбауы керек.</div></section>
+<section id="types"><div class="section-head"><div class="eyebrow">02 · Меншік нысандары</div><h2>Меншіктің негізгі түрлері</h2></div><div class="cards">
+<div class="card"><div class="icon">🏠</div><h3>Жеке меншік</h3><p>Азаматтарға немесе мемлекеттік емес ұйымдарға тиесілі мүлік. Мысалы: үй, телефон, велосипед.</p></div>
+<div class="card"><div class="icon">🏛️</div><h3>Мемлекеттік меншік</h3><p>Мемлекетке тиесілі мүлік. Мысалы: мемлекеттік мекемелердің ғимараттары, қоғамдық инфрақұрылым.</p></div>
+<div class="card"><div class="icon">🤝</div><h3>Ортақ меншік</h3><p>Бір мүлік екі немесе одан да көп адамның меншігінде болуы. Ол үлестік немесе бірлескен болуы мүмкін.</p></div>
+</div></section>
+<section id="rights"><div class="section-head"><div class="eyebrow">03 · Меншік иесінің құқықтары</div><h2>Үш негізгі өкілеттік</h2><p class="lead">Меншік құқығы дәстүрлі түрде үш негізгі өкілеттіктен тұрады.</p></div><div class="cards">
+<div class="card"><div class="icon">🔑</div><h3>Иелену</h3><p>Мүлікті өз қолында ұстау және оған нақты бақылау жасау. Мысалы, өз телефоныңды сақтау.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>Пайдалану</h3><p>Мүліктің пайдалы қасиеттерін қолдану. Мысалы, велосипедпен жүру немесе үйде тұру.</p></div>
+<div class="card"><div class="icon">📄</div><h3>Билік ету</h3><p>Мүліктің заңды тағдырын шешу. Мысалы, оны сату, сыйға тарту немесе жалға беру.</p></div>
+</div></section>
+<section id="protection"><div class="section-head"><div class="eyebrow">04 · Құқықты қорғау</div><h2>Меншік құқығы қалай қорғалады?</h2></div><div class="two-col">
+<div class="list-card"><h3>Меншік иесінің міндеттері</h3><ul><li>Мүлікті заңға сай пайдалану.</li><li>Басқа адамдардың құқықтарына зиян келтірмеу.</li><li>Заңда көзделген салықтар мен міндетті төлемдерді төлеу.</li><li>Қоршаған ортаға және қоғамдық қауіпсіздікке зиян келтірмеу.</li></ul></div>
+<div class="list-card"><h3>Құқық бұзылған жағдайда</h3><ul><li>Мүлікке қатысты құжаттарды сақтау.</li><li>Жағдайды растайтын дәлелдерді жинау.</li><li>Қажет болса, заңгерден кеңес алу.</li><li>Өз құқығын сот арқылы қорғауға жүгіну.</li></ul></div>
+</div><div class="note"><strong>Есте сақта:</strong> меншік құқығы маңызды болғанымен, ол шексіз емес. Оны жүзеге асыру кезінде заң мен өзге адамдардың құқықтары сақталуы қажет.</div></section>
+<section id="laws"><div class="section-head"><div class="eyebrow">05 · Құқықтық негіздер</div><h2>Меншік құқығын реттейтін заңнама</h2><p class="lead">Төмендегі кестеде тақырыпқа қатысты негізгі нормативтік актілер мен баптар көрсетілген.</p></div><div class="table-wrap"><table><thead><tr><th>Заң</th><th>Бап</th><th>Мазмұны</th></tr></thead><tbody><tr><td>ҚР Конституциясы</td><td>6-бап</td><td>Жеке және мемлекеттік меншік</td></tr><tr><td>Азаматтық кодекс</td><td>188-бап</td><td>Меншік құқығының мазмұны</td></tr><tr><td>Азаматтық кодекс</td><td>191-бап</td><td>Жеке меншік</td></tr><tr><td>Азаматтық кодекс</td><td>192-бап</td><td>Мемлекеттік меншік</td></tr><tr><td>Азаматтық кодекс</td><td>249-бап</td><td>Меншік құқығының тоқтатылуы</td></tr></tbody></table></div></section>
+<section><div class="section-head"><div class="eyebrow">06 · Өмірдегі мысал</div><h2>Қарапайым жағдай</h2></div><div class="steps">
+<div class="step"><h3>Телефон сатып алу</h3><p>Сатып алғаннан кейін телефон сенің жеке меншігіңе айналады.</p></div>
+<div class="step"><h3>Оны қолдану</h3><p>Телефонмен қоңырау шалып, сабақ оқып, суретке түсіре аласың.</p></div>
+<div class="step"><h3>Сату немесе сыйлау</h3><p>Заң талаптарын сақтай отырып, телефонды басқа адамға бере аласың.</p></div>
+</div></section>
+<section id="quiz"><div class="quiz"><div class="eyebrow">Біліміңді тексер</div><h2>Шағын тест</h2><div class="question" id="question">1. Меншік құқығының негізгі үш өкілеттігі қандай?</div><div id="options"></div><div id="feedback" aria-live="polite"></div></div></section>
+<section><div class="section-head"><div class="eyebrow">Қорытынды</div><h2>Заңды білу — өз құқығыңды қорғаудың негізі</h2><p class="lead">Меншік құқығы адамның мүлкін қорғауға және оны еркін пайдалануға мүмкіндік береді. Әр азамат өз құқығын біліп қана қоймай, басқа адамдардың да құқықтарын құрметтеуі керек.</p></div></section>
+</main>
+<footer><strong>ҚҰҚЫҚ ӘЛЕМІ</strong><br>Меншік құқығы туралы оқу-ақпараттық сайт<br><br>Материал оқу мақсатына арналған. Нақты құқықтық жағдай бойынша қолданыстағы заңнаманы және маман кеңесін басшылыққа алыңыз.</footer>
+<script>
+const questions=[
+{q:"1. Меншік құқығының негізгі үш өкілеттігі қандай?",a:["Иелену, пайдалану, билік ету","Сату, жалға алу, айырбастау","Оқу, жұмыс істеу, демалу"],c:0,why:"Дұрыс! Меншік иесінің негізгі өкілеттіктері — иелену, пайдалану және билік ету."},
+{q:"2. Мемлекеттік меншік кімге тиесілі?",a:["Тек жеке азаматқа","Мемлекетке","Кез келген дүкенге"],c:1,why:"Дұрыс! Мемлекеттік меншік мемлекетке тиесілі."},
+{q:"3. Бір мүлік бірнеше адамның меншігінде болса, бұл қалай аталады?",a:["Жеке меншік","Мемлекеттік меншік","Ортақ меншік"],c:2,why:"Дұрыс! Бірнеше меншік иесі болса, ол ортақ меншік деп аталады."}
+];
+let index=0,score=0;
+function render(){
+const q=questions[index];document.getElementById("question").textContent=q.q;
+document.getElementById("feedback").textContent="";
+const box=document.getElementById("options");box.innerHTML="";
+q.a.forEach((answer,i)=>{const b=document.createElement("button");b.className="option";b.textContent=answer;b.onclick=()=>choose(i);box.appendChild(b)});
+}
+function choose(i){
+const q=questions[index];const buttons=[...document.querySelectorAll(".option")];buttons.forEach(b=>b.disabled=true);
+const f=document.getElementById("feedback");
+if(i===q.c){score++;f.textContent=q.why}else{f.textContent="Дұрыс жауап: "+q.a[q.c]}
+const next=document.createElement("button");next.className="option";next.textContent=index===questions.length-1?"Нәтижені көру":"Келесі сұрақ →";next.onclick=()=>{
+index++;if(index<questions.length){render()}else{document.getElementById("question").textContent="Тест аяқталды!";document.getElementById("options").innerHTML="";f.textContent=`Сенің нәтижең: ${score} / ${questions.length}. Қатысқаның үшін рақмет!`;const again=document.createElement("button");again.className="option";again.textContent="Қайта өту";again.onclick=()=>{index=0;score=0;render()};document.getElementById("options").appendChild(again)}
+};document.getElementById("options").appendChild(next);
+}
+render();
+</script>
+</body>
+</html>
